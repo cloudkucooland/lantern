@@ -11,18 +11,17 @@
 static const char *TAG = "BUTTON";
 
 static void button_single_click_event_cb(void *arg, void *data) {
-  ESP_LOGI(TAG, "Button single click!");
+  ESP_LOGI(TAG, "button press");
   set_brightness((get_brightness() + 1) % 8);
 }
 
 static void button_double_click_event_cb(void *arg, void *data) {
-  ESP_LOGI(TAG, "Button double click!");
+  ESP_LOGI(TAG, "double-press: turning off");
   set_brightness(0);
 }
 
 static void button_long_press_event_cb(void *arg, void *data) {
   ESP_LOGI(TAG, "Button long press!");
-  set_brightness(8); // or start bt pairing?
 }
 
 static void button_repeat_event_cb(void *arg, void *data) {

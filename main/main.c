@@ -13,7 +13,7 @@
 
 void app_main(void) {
   // run the lights on very-low-priority
-  xTaskCreate(start_neopixel, "start_neopixel", 2048, NULL, tskIDLE_PRIORITY,
+  xTaskCreate(start_neopixel, "start_neopixel", 2048, NULL,  2, // tskIDLE_PRIORITY,
               NULL);
 
   start_buttonread();
