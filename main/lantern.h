@@ -2,7 +2,6 @@ void start_neopixel(void *);
 void set_brightness(int);
 int get_brightness(void);
 void start_buttonread();
-
 void start_deepsleep();
 
 #define PIXEL_COUNT 12
